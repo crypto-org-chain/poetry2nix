@@ -10,7 +10,7 @@ packages = [{include = "dependency_groups"}]
 python = "^3.10"
 
 [tool.poetry.group.foo.dependencies]
-Flask = "^2.2.2"
+Flask = "^3.1.3"
 
 [tool.poetry.group.bar.dependencies]
 alembic = "^1.8.1"
